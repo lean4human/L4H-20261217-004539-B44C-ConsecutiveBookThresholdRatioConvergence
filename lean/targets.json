@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004539-B44C-ConsecutiveBookThresholdRatioConvergence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0298bdff18601577cc6536b3eee5b1af3e334484759373650c5b7e2ade1ead4c",
+      "source": {
+        "revision": "e8c8059026069c98a1aab70953ef06f57b2189bc",
+        "path": "README.md",
+        "sha256": "a1807544fc5f1a163ff75bdc3031e0049884637da2ff1951a4e068ac69ace107",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 11, pp. 226–227. The threshold definition spans the page break. The sentence beginning “But perhaps” on p. 227 asks about the ratio. Problem 600, main statement. The second question asks whether the ratio tends to one.",
+        "prior_credit": "Paul Erdős posed both limits. Ruzsa and Szemerédi established a subquadratic bound for fixed book size, as recorded in the Problem 600 commentary. The Formal Conjectures authors formalized the two questions."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $r\\ge 2$, is it true that $$\\frac{e(n,r+1)}{e(n,r)}\\longrightarrow 1 \\qquad\\text{as }n\\to\\infty?$$",
+          "title": "Erdős Problem 600, Part II — Convergence of the Ratio of Consecutive Book Thresholds to One",
+          "value": "A formal answer determines whether the edge thresholds for two successive book sizes are asymptotically equal in relative terms."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $r\\ge 2$，是否有 $$\\frac{e(n,r+1)}{e(n,r)}\\longrightarrow 1 \\qquad(n\\to\\infty)?$$",
+          "title": "Erdős 问题第 600 题第二问：相邻书图阈值之比是否趋于一",
+          "value": "形式化这一问可以判定，迫使相邻两个书图大小所需的边数阈值在相对意义下是否渐近相等。"
+        }
+      }
+    }
+  }
 }
